@@ -1,17 +1,32 @@
 {
-  "name": "bid-automator",
+  "name": "bet-automator",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "bot": "tsx lib/bot/index.ts",
+    "setup": "./scripts/run-all.sh",
+    "test:markov": "tsx scripts/test-markov.ts",
+    "test:markov-real": "tsx scripts/test-markov-real.ts",
+    "export:markov": "python3 scripts/export-markov-config.py"
   },
   "dependencies": {
     "next": "16.1.1",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "playwright": "^1.49.1",
+    "playwright-core": "^1.49.1",
+    "zustand": "^5.0.2",
+    "dotenv": "^16.4.7",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "recharts": "^2.15.0",
+    "lucide-react": "^0.468.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.6.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -21,6 +36,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.1.1",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "tsx": "^4.19.2"
   }
 }

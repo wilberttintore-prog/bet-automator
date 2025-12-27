@@ -1,0 +1,13 @@
+{
+  "total_sequences": 3406,
+  "filtered_count": 1452,
+  "another_count": 4858,
+  "freq_threshold": 1,
+  "n_seq_threshold": 2,
+  "p_cond_threshold": 0.1,
+  "range1_min": "1",
+  "range1_max": "20",
+  "range2_min": "50",
+  "range2_max": "69",
+  "use_mod_filter": "Usar Filtro MODO"
+}

@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "id": "result_1703632800000_abc123",
+      "number": 15,
+      "timestamp": "2025-12-26T10:00:00.000Z",
+      "m2Prediction": 23,
+      "m3Prediction": 42,
+      "signal": "",
+      "jValue": 0
+    },
+    {
+      "id": "result_1703632860000_def456",
+      "number": 23,
+      "timestamp": "2025-12-26T10:01:00.000Z",
+      "m2Prediction": 7,
+      "m3Prediction": 15,
+      "signal": "",
+      "jValue": 0
+    },
+    {
+      "id": "result_1703632920000_ghi789",
+      "number": 7,
+      "timestamp": "2025-12-26T10:02:00.000Z",
+      "m2Prediction": 31,
+      "m3Prediction": 23,
+      "signal": "1",
+      "jValue": 5
+    },
+    {
+      "id": "result_1703632980000_jkl012",
+      "number": 42,
+      "timestamp": "2025-12-26T10:03:00.000Z",
+      "m2Prediction": 18,
+      "m3Prediction": 7,
+      "signal": "",
+      "jValue": 10
+    },
+    {
+      "id": "result_1703633040000_mno345",
+      "number": 31,
+      "timestamp": "2025-12-26T10:04:00.000Z",
+      "m2Prediction": 12,
+      "m3Prediction": 42,
+      "signal": "",
+      "jValue": 15
+    }
+  ],
+  "balance": 16500.75,
+  "withdrawAmount": 0,
+  "lastUpdate": "2025-12-26T10:04:00.000Z",
+  "metadata": {
+    "totalGames": 5,
+    "startedAt": "2025-12-26T10:00:00.000Z",
+    "lastResultAt": "2025-12-26T10:04:00.000Z"
+  }
+}
